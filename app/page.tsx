@@ -1,10 +1,7 @@
 'use client';
 
-import { useState, useRef, useEffect } from 'react';
+import { useState, useRef } from 'react';
 import {
-  Wifi,
-  Laptop,
-  Coffee,
   Globe,
   CheckCircle,
   ArrowRight,
@@ -87,7 +84,7 @@ export default function Home() {
           </h1>
 
           <p className="text-xl md:text-2xl text-white/90 mb-12 max-w-4xl mx-auto leading-relaxed">
-            Lombok's first tech-optimized workspace where innovators launch startups,
+            Lombok&apos;s first tech-optimized workspace where innovators launch startups,
             ship products, and scale ventures while living the ultimate digital nomad dream.
           </p>
 
@@ -118,7 +115,7 @@ export default function Home() {
             </h2>
             <div className="w-24 h-1 bg-gradient-to-r from-purple-600 to-teal-600 mx-auto mb-8 rounded-full"></div>
             <p className="text-xl text-slate-600 max-w-4xl mx-auto leading-relaxed">
-              We're creating Indonesia's premier tech hub where ambitious builders combine
+              We&apos;re creating Indonesia&apos;s premier tech hub where ambitious builders combine
               cutting-edge infrastructure with tropical tranquility to accelerate innovation.
             </p>
           </div>
@@ -176,7 +173,7 @@ export default function Home() {
               Ready to Build?
             </h2>
             <p className="text-xl text-slate-300 max-w-3xl mx-auto leading-relaxed">
-              Join the founding circle of innovators shaping Lombok's tech revolution.
+              Join the founding circle of innovators shaping Lombok&apos;s tech revolution.
               Limited founding memberships available.
             </p>
           </div>
